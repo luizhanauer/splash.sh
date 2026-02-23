@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <filter id="glow-green" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="12" result="blur1" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur1" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glow-blue" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="12" result="blur1" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur1" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#050505" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="110" fill="url(#bg-grad)" />
+  
+  <rect x="12" y="12" width="488" height="488" rx="98" fill="none" stroke="#1E3A8A" stroke-width="8" opacity="0.6" />
+
+  <circle cx="90" cy="90" r="20" fill="#ff5f56" />
+  <circle cx="160" cy="90" r="20" fill="#ffbd2e" />
+  <circle cx="230" cy="90" r="20" fill="#27c93f" />
+
+  <polyline 
+    points="140,210 240,280 140,350" 
+    fill="none" 
+    stroke="#39ff14" 
+    stroke-width="44" 
+    stroke-linecap="round" 
+    stroke-linejoin="round" 
+    filter="url(#glow-green)" 
+  />
+
+  <line 
+    x1="280" y1="350" 
+    x2="400" y2="350" 
+    fill="none" 
+    stroke="#3b82f6" 
+    stroke-width="44" 
+    stroke-linecap="round" 
+    filter="url(#glow-blue)" 
+  />
+</svg>
